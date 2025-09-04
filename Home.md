@@ -1,4 +1,4 @@
-# 📘 Wiki del Proyecto ArquIA
+# Wiki del Proyecto ArquIA
 
 Este documento resume la instalación, uso, validación y arquitectura del proyecto **ArquIA**. Forma parte de la documentación oficial de tesis.
 
